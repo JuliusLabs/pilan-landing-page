@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pilan — Private period and cycle tracker for Android</title>
+  <meta name="description" content="See your period forecast, track daily changes and ask questions about your own patterns. Join Pilan’s free 14-day Android beta.">
+  <meta name="theme-color" content="#fff9f6">
+  <meta property="og:title" content="What’s your cycle telling you?">
+  <meta property="og:description" content="Meet Pilan, a private cycle tracker with an offline companion. Try the Android beta for free.">
+  <meta property="og:image" content="assets/share.jpg">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 5.6Q7 3.5 9 4.7l11 6.2q1.9 1.1 0 2.2L9 19.3Q7 20.5 7 18.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="android" viewBox="0 0 24 24"><path d="M1 18a11 11 0 0 1 22 0Z" fill="currentColor" stroke="none"/><path d="m5 4 3 5m11-5-3 5"/><g stroke="none" fill="white"><circle cx="7" cy="14" r="1.2"/><circle cx="17" cy="14" r="1.2"/></g></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.15m4 0h.15m4 0h.15M8 17h.15m4 0h.15"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.7 12.5C-2 6.2 6.4-.9 12 5.5 17.6-.9 26 6.2 20.3 12.5Z"/><path d="M6.5 11.5h3l1.5-3 2 6 1.5-3h3"/></symbol>
+    <symbol id="trend" viewBox="0 0 24 24"><path d="M3 20h18M5 15v-3m7 3V9m7 6V4" stroke-width="2.6"/></symbol>
+    <symbol id="stars" viewBox="0 0 24 24"><path d="M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Zm9-2v6m-3-3h6"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+
+  <main>
+    <div class="cover" id="top">
+      <header class="wrap">
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44">Pilan</a>
+        <nav id="nav" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#beta">How to join</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="button small" href="#beta">Join the beta <svg aria-hidden="true"><use href="#up"/></svg></a>
+        <button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+      </header>
+      <section class="hero wrap" aria-labelledby="headline">
+        <div class="copy">
+          <div class="eyebrow"><span class="live"></span> Android beta · Testers wanted</div>
+          <h1 id="headline">What’s your<br><em>cycle telling you?</em></h1>
+          <p>Track your period, mood and energy in one place. Ask Pilan about your patterns and get answers from your own check-ins, even offline.</p>
+          <div class="actions">
+            <a class="button" href="#beta">Join the free beta <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="demo" id="watch" href="assets/demo.mp4" aria-label="Watch the 48-second check-in demo"><span><svg aria-hidden="true"><use href="#play"/></svg></span>Watch demo</a>
+          </div>
+          <div class="facts"><svg aria-hidden="true"><use href="#android"/></svg> Android <i></i> Ages 18+ <i></i> 14-day test</div>
+        </div>
+        <div class="art">
+          <div class="phone">
+            <div class="screen">
+              <div class="status" aria-hidden="true">9:41 <b></b>
+                <svg viewBox="0 0 42 12"><path d="M1 10 10 2v8Zm12-6q6-5 13 0l-6.5 7Zm17-.5h9V10h-9Z" fill="currentColor" stroke="none"/><path d="M33 2h3"/></svg>
+              </div>
+              <img src="assets/home.webp" width="730" height="1580" fetchpriority="high" alt="Pilan’s Today screen showing Maya’s cycle, period estimate and daily mood check-in.">
+              <div class="chin"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <nav class="strip wrap" aria-label="Explore Pilan features">
+      <a href="#features" data-panel="calendar"><span><svg aria-hidden="true"><use href="#calendar"/></svg></span>Cycle forecasts</a>
+      <a href="#features" data-panel="log"><span><svg aria-hidden="true"><use href="#heart"/></svg></span>Daily check-ins</a>
+      <a href="#features" data-panel="insights"><span><svg aria-hidden="true"><use href="#trend"/></svg></span>Personal insights</a>
+      <a href="#features" data-panel="companion"><span><svg aria-hidden="true"><use href="#stars"/></svg></span>Offline companion</a>
+    </nav>
+
+    <section id="features" class="tour wrap">
+      <div class="tour-heading">
+        <div class="eyebrow">Explore Pilan</div>
+        <h2>From daily details<br>to <em>clearer patterns.</em></h2>
+      </div>
+      <figure data-show="companion">
+        <img id="sample" width="390" height="844" src="assets/companion.webp" alt="Pilan answers a question about the next period using the past six cycles.">
+        <figcaption>
+          <button aria-label="Previous feature" data-move="-1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span aria-live="polite">Companion · 1 of 4</span>
+          <button aria-label="Next feature" data-move="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </figcaption>
+      </figure>
+      <div class="choices">
+        <details name="feature" data-view="companion" open>
+          <summary>Ask in your own words <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>“When is my next period?” Companion looks at the cycles you’ve saved, explains its estimate and works without an internet connection.</p>
+        </details>
+        <details name="feature" data-view="calendar">
+          <summary>Plan around your period <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>See your likely period window on the calendar. Tap a past date to revisit your mood, sleep and symptoms from that day.</p>
+        </details>
+        <details name="feature" data-view="log">
+          <summary>Check in with a few taps <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Record how you feel, how long you slept or how heavy your flow is. Choose what matters today and skip the rest.</p>
+        </details>
+        <details name="feature" data-view="insights">
+          <summary>Spot what keeps repeating <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Compare cycle lengths and energy across phases. See whether a symptom often shows up around the same time each cycle.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="privacy" id="privacy">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow"><svg aria-hidden="true"><use href="#lock"/></svg> Your privacy</div>
+          <h2>Your health logs<br>stay <em>on your phone.</em></h2>
+        </div>
+        <div>
+          <p>Use Pilan without creating an app account. Your check-ins and Companion conversations are stored locally. Save an encrypted backup or export a PDF when you choose.</p>
+          <p class="fine">Pilan is ad-supported. Google AdMob may collect device identifiers and ad interactions. Your health logs stay out of ad requests.</p>
+          <a class="text-link" href="https://juliuslabs.github.io/pilan-privacy-policy/">Read the privacy policy <svg aria-hidden="true"><use href="#up"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap split beta" id="beta" aria-labelledby="beta-title">
+      <div>
+        <div class="eyebrow">The Android beta</div>
+        <h2 id="beta-title">Become a<br><em>Pilan tester.</em></h2>
+        <p>Use the same Google account in Google Groups, your browser and the Play Store on your Android phone.</p>
+      </div>
+      <ol>
+        <li>
+          <h3>Join the tester group</h3>
+          <p>Sign in to Google Groups, open <strong>Pilan Closed Test</strong> and select <strong>Join group</strong>. Once you’re a member, return here for step 2.</p>
+          <a class="button" id="group" href="https://groups.google.com/g/pilan-testers/about" target="_blank" rel="noopener noreferrer">Open Google Group <svg aria-hidden="true"><use href="#up"/></svg></a>
+          <p class="group-help">Can’t see the join button? <a id="group-search" href="https://groups.google.com/search?q=pilan-testers%40googlegroups.com" target="_blank" rel="noopener noreferrer">Find Pilan in Google Groups</a> and select the group name.</p>
+        </li>
+        <li>
+          <h3>Opt in on Google Play</h3>
+          <p>Open the testing page and choose <strong>Become a tester</strong>. This step enrolls you in the beta.</p>
+          <a class="button" id="optin" href="https://play.google.com/apps/testing/com.pilan.app" target="_blank" rel="noopener noreferrer">Open testing page <svg aria-hidden="true"><use href="#up"/></svg></a>
+        </li>
+        <li>
+          <h3>Install Pilan and try it for 14 days</h3>
+          <p>Follow the Google Play download link on the confirmation page and tap <strong>Install</strong>. Stay enrolled for 14 consecutive days and try logging a few check-ins with fictional data.</p>
+        </li>
+      </ol>
+    </section>
+    <section class="wrap split faq" id="faq">
+      <h2>Questions?</h2>
+      <div>
+        <details><summary>Who can join the beta?</summary><p>The free beta is for adults aged 18 and over with a compatible Android phone and a Google Play account. You can leave at any time from your testing link.</p></details>
+        <details><summary>Do I have to use real health data?</summary><p>No. Made-up dates, moods and symptoms work for the entire test. You can reset your data in Settings afterward.</p></details>
+        <details><summary>How accurate are the predictions?</summary><p>Pilan estimates dates using past cycles. Predictions can be wrong. Pilan is a wellness journal. Do not rely on it for contraception, diagnosis or treatment.</p></details>
+        <details><summary>Why does Google Groups say I don’t have permission?</summary><p>Only members can read the group conversations. Sign in with your Play Store account and use the <a href="#group">Open Google Group button</a> to reach the About page. If Pilan Closed Test already appears under My groups, continue to <a href="#optin">step 2</a>.</p></details>
+        <details><summary>What if Google Play says I’m ineligible?</summary><p>Check that you’re a member of Pilan Closed Test and that the same account is selected in Google Groups, your browser and the Play Store. If you joined Pilan’s internal test, leave that test first. Then retry <a href="#optin">step 2</a>.</p></details>
+        <details><summary>How do I share feedback?</summary><p>Open Pilan’s page in the Play Store. Under <strong>Private feedback to developer</strong>, tap <strong>Write feedback</strong>. Tell us what you tried and what happened. Leave out personal health details.</p></details>
+      </div>
+    </section>
+    <section class="closing">
+      <h2>Get to know <em>your cycle.</em></h2>
+      <a class="button" href="#beta">Join the free beta <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="30" height="30">Pilan</a>
+    <span>© JuliusLabs</span>
+    <a href="https://juliuslabs.github.io/pilan-privacy-policy/">Privacy policy</a>
+    <a href="#beta">How to join</a>
+  </footer>
+  <dialog id="movie" aria-label="Daily check-in demo">
+    <button class="dismiss" aria-label="Close demo"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <video controls playsinline preload="none" src="assets/demo.mp4" aria-label="A 48-second look at how to log sleep, water, mood and energy, then revisit the day in Pilan’s calendar. Music and sound effects only."></video>
+  </dialog>
+</body>
+</html>
